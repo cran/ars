@@ -4,11 +4,13 @@ tools::package_native_routine_registration_skeleton("/home/pperez/ars")
 */
 
 #include <stdlib.h> // for NULL
+#include <Rinternals.h>
 #include <R_ext/Rdynload.h>
 
 /* .C calls */
-extern void initial_(void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *);
-extern void sample_(void *, void *, void *, void *, void *, void *, void *);
+
+extern void initial_(const int *, const int *, const double *, const double *, const double *, const double *, const int *, double *, const int *, double *, int *, int *, double *);
+extern void sample_(int *, double *, SEXP, SEXP, SEXP, double *, int *);
 
 static const R_CMethodDef CEntries[] = {
     {"initial_", (DL_FUNC) &initial_, 13},

@@ -1,7 +1,7 @@
 Package: ars
 Title: Adaptive Rejection Sampling
-Version: 0.8
-Date: 2024-09-05
+Version: 0.9
+Date: 2026-11-25
 Authors@R: c(person(given = "Paulino",
             family = "Perez Rodriguez",
             role = c("aut", "cre"),
@@ -12,8 +12,8 @@ Depends: R (>= 3.1.2)
 Description: Adaptive Rejection Sampling, Original version.
 License: GPL (>= 2)
 NeedsCompilation: yes
-Packaged: 2024-09-05 20:26:20 UTC; pperez
 Author: Paulino Perez Rodriguez [aut, cre] (Original C++ code from Arnost
     Komarek based on ars.f written by P. Wild and W. R. Gilks)
+Packaged: 2026-11-28 01:06:25 UTC; paulino
 Repository: CRAN
-Date/Publication: 2024-09-06 15:30:05 UTC
+Date/Publication: 2026-11-28 03:20:02 UTC
